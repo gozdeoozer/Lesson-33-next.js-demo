@@ -50,8 +50,14 @@ function Button({
   size = "default",
   asChild = false,
   ...props
-}) {
-  const Comp = asChild ? Slot.Root : "button"
+}: {
+  className?: string
+  variant?: any
+  size?: any
+  asChild?: boolean
+} & React.ButtonHTMLAttributes<HTMLButtonElement>) {
+  
+  const Comp = "button" as React.ElementType
 
   return (
     <Comp
