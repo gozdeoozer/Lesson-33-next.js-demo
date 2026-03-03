@@ -1,7 +1,5 @@
 'use client';
 
-import { Subtitle } from '@/components/Subtitle';
-import { Body2 } from '@/components/Body2';
 import {
   useQuotesContext,
   useQuotesDispatchContext,
@@ -30,8 +28,8 @@ export default function UserQuotes() {
               ❤️
             </button>
             <div>
-              <Subtitle title={quote.quote} />
-              <Body2>{quote.author}</Body2>
+              <h2 className="text-xl font-semibold">{quote.quote}</h2>
+<p className="text-sm text-slate-300">{quote.author}</p>
             </div>
           </div>
         ))}
