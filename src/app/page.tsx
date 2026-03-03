@@ -3,7 +3,7 @@
 
 
 import { useQuotesContext, useQuotesDispatchContext } from "./QuotesContext";
-import { useUserContext } from "./UserContext";
+import { useUserContext } from "../context/UserContext";
 
 export default function Home() {
   const { quotes, currentIndex } = useQuotesContext();

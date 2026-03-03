@@ -1,10 +1,9 @@
 'use client';
 
-import { useUserContext } from '@/app/UserContext';
-
+import { useUserContext } from "@/context/UserContext";
 export default function ProfilePage() {
   const user = useUserContext();
-
+ 
   return (
     <main className="min-h-dvh flex items-center justify-center">
       <div className="w-full max-w-md bg-slate-700 p-10 rounded-md text-center">

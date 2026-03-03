@@ -4,7 +4,7 @@ export const metadata = {
 };
 
 import "./globals.css";
-import { UserProvider } from "./UserContext";
+import { UserProvider } from "../context/UserContext";
 import { QuotesProvider } from "./QuotesContext";
 
 export default function RootLayout({ children }) {
